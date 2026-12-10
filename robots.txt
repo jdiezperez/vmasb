@@ -1,27 +1,4 @@
-# Public pages are available to search engines and AI crawlers.
 User-agent: *
-Allow: /
-
-# AI search and assistant crawlers
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://vmasb.com/sitemap.xml
